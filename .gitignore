@@ -1,0 +1,11 @@
+# Raw team archive (18 GB Google Drive ZIPs & internal spreadsheets - never commit!)
+materials/
+*.zip
+*.7z
+*:Zone.Identifier
+
+# OS & Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="puffGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2BC4F3"/>
+      <stop offset="100%" stop-color="#1E489E"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#puffGrad)" stroke="#0F2557" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="22" ry="11" transform="rotate(-18 32 32)" fill="#FFFFFF" stroke="#0F2557" stroke-width="2.5"/>
+  <ellipse cx="32" cy="32" rx="14" ry="6.5" transform="rotate(-18 32 32)" fill="none" stroke="#2BC4F3" stroke-width="2"/>
+  <circle cx="17" cy="17" r="4" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="48" cy="46" r="3.2" fill="#FFFFFF" opacity="0.85"/>
+</svg>

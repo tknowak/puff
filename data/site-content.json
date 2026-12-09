@@ -1,0 +1,131 @@
+{
+  "siteUrl": "https://puffpoznan.pl",
+  "activeSeason": "auto",
+  "socials": {
+    "discordServerName": "PUFF - Poznań Ultimate Fun Frisbee",
+    "discordInviteUrl": "https://discord.gg/cn4qH5C6R",
+    "facebookUrl": "https://www.facebook.com/PoznanUltimateFunFrisbeePUFF/",
+    "instagramUrl": "https://www.instagram.com/puff_poznan_frisbee/",
+    "instagramHandle": "@puff_poznan_frisbee"
+  },
+  "trainings": {
+    "winter": {
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hala+Sportowa+Uniwersytetu+Przyrodniczego+Dojazd+7+Poznan",
+      "photo": "assets/photos/hala-jump-catch.jpg",
+      "pl": {
+        "eyebrow": "Jesień – Zima (Hala)",
+        "title": "Hala Sportowa UP",
+        "dayTime": "Każdy wtorek, godz. 22:00",
+        "location": "ul. Dojazd 7, Poznań (Uniwersytet Przyrodniczy)",
+        "gear": "Czyste buty halowe na zmianę, strój sportowy, woda, jasna i ciemna koszulka",
+        "cost": "Pierwszy trening GRATIS! Kolejne wejścia: wspólna zrzutka na wynajem hali",
+        "mapsLabel": "Otwórz w Google Maps"
+      },
+      "en": {
+        "eyebrow": "Autumn – Winter (Indoor)",
+        "title": "UP Sports Hall",
+        "dayTime": "Every Tuesday at 22:00 (10:00 PM)",
+        "location": "ul. Dojazd 7, Poznań (University of Life Sciences)",
+        "gear": "Clean non-marking indoor shoes, sportswear, water, light & dark shirt",
+        "cost": "First session FREE! Subsequent sessions: shared hall rental split",
+        "mapsLabel": "Open in Google Maps"
+      }
+    },
+    "summer": {
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dzwon+Pokoju+Park+Cytadela+Poznan",
+      "photo": "assets/photos/cytadela-meadow-wide.jpg",
+      "pl": {
+        "eyebrow": "Wiosna – Lato (Plener)",
+        "title": "Park Cytadela",
+        "dayTime": "Każda środa, godz. 18:00",
+        "location": "Polana pod Dzwonem Pokoju, Park Cytadela, Poznań",
+        "gear": "Buty do biegania lub korki/turfy, woda, jasna i ciemna koszulka",
+        "cost": "100% za darmo przez całe lato!",
+        "mapsLabel": "Pinezka pod Dzwonem Pokoju"
+      },
+      "en": {
+        "eyebrow": "Spring – Summer (Outdoor)",
+        "title": "Cytadela Park",
+        "dayTime": "Every Wednesday at 18:00 (6:00 PM)",
+        "location": "Meadow by the Peace Bell (Dzwon Pokoju), Cytadela Park, Poznań",
+        "gear": "Running shoes or cleats/turfs, water, light & dark shirt",
+        "cost": "100% free all summer long!",
+        "mapsLabel": "Pin by the Peace Bell"
+      }
+    }
+  },
+  "gallery": [
+    {
+      "file": "assets/photos/hero-cytadela-team.jpg",
+      "category": "cytadela",
+      "pl": "Ekipa PUFF na Polanie pod Dzwonem Pokoju – Park Cytadela",
+      "en": "PUFF squad at the Peace Bell meadow – Cytadela Park"
+    },
+    {
+      "file": "assets/photos/outdoor-handler-pivot.jpg",
+      "category": "cytadela",
+      "pl": "Rozegranie dysku i pivot na trawie",
+      "en": "Disc handling and grass pivot action"
+    },
+    {
+      "file": "assets/photos/hala-sky-duel.jpg",
+      "category": "hala",
+      "pl": "Walka w powietrzu o wysoki dysk na hali",
+      "en": "High-flying indoor sky duel for the disc"
+    },
+    {
+      "file": "assets/photos/cytadela-training-squad.jpg",
+      "category": "cytadela",
+      "pl": "Wspólny trening na Cytadeli (czworonożni kibice mile widziani!)",
+      "en": "Open training at Cytadela Park (four-legged fans always welcome!)"
+    },
+    {
+      "file": "assets/photos/hala-mixed-handler.jpg",
+      "category": "hala",
+      "pl": "Gramy w składach koedukacyjnych (Mixed) – hala zimą",
+      "en": "Mixed-gender indoor ultimate action"
+    },
+    {
+      "file": "assets/photos/beach-tournament-crew.jpg",
+      "category": "ekipa",
+      "pl": "Wyjazdowy turniej plażowy w koszulkach z Kozowcą",
+      "en": "Beach ultimate tournament trip in our Kozowca jerseys"
+    },
+    {
+      "file": "assets/photos/hala-high-grab.jpg",
+      "category": "hala",
+      "pl": "Wysoki chwyt w strefie punktowej",
+      "en": "Soaring endzone grab indoors"
+    },
+    {
+      "file": "assets/photos/hala-spirit-fairplay.jpg",
+      "category": "hala",
+      "pl": "Spirit of the Game – gramy fair play i bez sędziów",
+      "en": "Spirit of the Game – self-officiated fair play on court"
+    },
+    {
+      "file": "assets/photos/tournament-grass-chill.jpg",
+      "category": "ekipa",
+      "pl": "Regeneracja między meczami na turnieju – Fun mamy w nazwie!",
+      "en": "Mid-tournament sideline chill – Fun is our middle name!"
+    },
+    {
+      "file": "assets/photos/hala-team-cut.jpg",
+      "category": "hala",
+      "pl": "Dynamiczne ścięcie po dysk w niebieskich barwach Poznania",
+      "en": "Sharp indoor cut in our Poznań street-map jerseys"
+    },
+    {
+      "file": "assets/photos/indoor-cup-team.jpg",
+      "category": "ekipa",
+      "pl": "Drużyna PUFF Poznań na halowym turnieju GOSiR Cup w Dopiewie",
+      "en": "PUFF Poznań squad at the GOSiR Cup indoor tournament"
+    },
+    {
+      "file": "assets/photos/poznan-after-integration.jpg",
+      "category": "ekipa",
+      "pl": "Po treningach i turniejach równie ważna jest integracja na mieście",
+      "en": "Off-field hangouts in Poznań are half the fun"
+    }
+  ]
+}
